@@ -1,0 +1,29 @@
+{
+    "name": "agenciafmd/filament-pages",
+    "description": "Filament - Páginas",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Agência FMD",
+            "email": "joao.paulo@fmd.ag"
+        }
+    ],
+    "require": {
+        "php": "^8.5",
+        "agenciafmd/filament-admix": "v2.x-dev|dev-master"
+    },
+    "autoload": {
+        "psr-4": {
+            "Agenciafmd\\Pages\\": "src/",
+            "Agenciafmd\\Pages\\Database\\Factories\\": "database/factories/",
+            "Agenciafmd\\Pages\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Agenciafmd\\Pages\\Providers\\PageServiceProvider"
+            ]
+        }
+    }
+}
